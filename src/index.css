@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+
+/* Typewriter animation */
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink {
+  50% { border-color: transparent }
+}
+
+.typewriter {
+  display: inline-block;
+  overflow: hidden;              /* hides text until typed */
+  white-space: nowrap;           /* keeps text on one line */
+  border-right: 4px solid #fff;  /* cursor bar */
+  width: 0;                      /* start hidden */
+  animation: typing 4s steps(30, end) forwards, blink .75s step-end infinite;
+}
+
+/* Smooth floating animation */
+@keyframes float {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-5px); }
+  100% { transform: translateY(0); }
+}
+
+.float-slow {
+  animation: float 3s ease-in-out infinite; /* slow & smooth float */
+}
+@keyframes float-mid {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-13px); }
+  100% { transform: translateY(0); }
+}
+
+.float-mid {
+  animation: float-mid 3s ease-in-out infinite; /* slow & smooth float */
+}
+
+
