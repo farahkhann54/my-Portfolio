@@ -52,7 +52,7 @@ const Home = () => {
         {/* Profile picture with smooth floating */}
         <div className='h-115 w-85 rounded-xl  flex items-center justify-center float-slow'>
           <img 
-            src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e" 
+            src="https://i.pinimg.com/736x/55/93/59/559359b44d3a314c6fbc0072d3185c8d.jpg" 
             alt="Farah Khan" 
             className='h-110 w-80 rounded-xl float-slow border-8 border-gray-800'
           />
