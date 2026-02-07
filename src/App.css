@@ -1,1 +1,31 @@
-@import "tailwindcss";
+/* ✅ Container to hold both lists side by side */
+.scroll-container {
+  display: flex;
+  width: max-content;
+  animation: loop-scroll 15s linear infinite;
+}
+
+/* ✅ Keyframes for infinite scroll */
+@keyframes loop-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ✅ Shadow fade effect */
+.fade-left, .fade-right {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 80px; /* adjust shadow width */
+  pointer-events: none; /* lets clicks pass through */
+}
+
+.fade-left {
+  left: 0;
+  background: linear-gradient(to right, rgba(64,64,64,1), rgba(64,64,64,0));
+}
+
+.fade-right {
+  right: 0;
+  background: linear-gradient(to left, rgba(64,64,64,1), rgba(64,64,64,0));
+}
