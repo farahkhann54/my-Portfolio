@@ -3,7 +3,13 @@
   display: flex;
   width: max-content;
   animation: loop-scroll 15s linear infinite;
+  animation-play-state: running; /* default: always running */
 }
+
+.scroll-container:hover {
+  animation-play-state:paused; /* override pause on hover */
+}
+
 
 /* ✅ Keyframes for infinite scroll */
 @keyframes loop-scroll {
@@ -22,10 +28,10 @@
 
 .fade-left {
   left: 0;
-  background: linear-gradient(to right, rgba(64,64,64,1), rgba(64,64,64,0));
+  background: linear-gradient(to right, rgb(9, 9, 9), rgba(64,64,64,0));
 }
 
 .fade-right {
   right: 0;
-  background: linear-gradient(to left, rgba(64,64,64,1), rgba(64,64,64,0));
+  background: linear-gradient(to left, rgb(9, 9, 9), rgba(64,64,64,0));
 }
