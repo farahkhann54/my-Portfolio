@@ -1,39 +1,55 @@
-import React from 'react'
-import '../App.css' // ✅ include our custom styles
-
+import React from 'react';
+// import { motion } from 'framer-motion';
+import '../App.css';
+import { motion } from 'framer-motion';
 const Technologies = () => {
-  return ( 
-    <div className='h-50 w-full bg-black '>
-    <div className='h-50 w-300 m-auto bg-black flex flex-col gap-5 items-center justify-center overflow-hidden relative'>
-        <h1>Technologies | work with</h1>
-        <div className='w-full relative '>
-            {/* ✅ Wrapper with duplicated list for seamless loop */}
-            <div className="scroll-container ">
-              <ul className='flex gap-5 font-bold text-gray-300'>
-                <li className='h-25 w-50 bg-gray-900 rounded-xl text-2xl flex items-center justify-center'>Javascript</li>
-                <li className='h-25 w-50 bg-gray-900 rounded-xl text-2xl flex items-center justify-center'>React</li>
-                <li className='h-25 w-50 bg-gray-900 rounded-xl text-2xl flex items-center justify-center'>Tailwind</li>
-                <li className='h-25 w-50 bg-gray-900 rounded-xl text-2xl flex items-center justify-center'>Node.js</li>
-                <li className='h-25 w-50 bg-gray-900 rounded-xl text-2xl flex items-center justify-center'>MongoDB</li>
-              </ul>
+  const techs = ["Javascript", "React", "Tailwind", "Express", "Next.js"];
 
-              {/* ✅ Duplicate list with margin-left so there’s space before repeating */}
-              <ul className='flex gap-5 font-bold text-gray-300 ml-5'>
-                <li className='h-25 w-50 bg-gray-900 rounded-xl text-2xl flex items-center justify-center'>Javascript</li>
-                <li className='h-25 w-50 bg-gray-900 rounded-xl text-2xl flex items-center justify-center'>React</li>
-                <li className='h-25 w-50 bg-gray-900 rounded-xl text-2xl flex items-center justify-center'>Tailwind</li>
-                <li className='h-25 w-50 bg-gray-900 rounded-xl text-2xl flex items-center justify-center'>Node.js</li>
-                <li className='h-25 w-50 bg-gray-900 rounded-xl text-2xl flex items-center justify-center'>MongoDB</li>
-              </ul>
-            </div>
+  return (
+    <div className='w-full bg-black py-16 overflow-hidden'>
+      <div className='max-w-7xl mx-auto flex flex-col gap-10 items-center justify-center relative px-4'>
+        
+        <h1 className='text-gray-400 uppercase tracking-[0.3em] text-sm font-semibold'>
+          Technologies I work with
+        </h1>
 
-            {/* ✅ Shadow overlays on left and right */}
-            <div className="fade-left"></div>
-            <div className="fade-right"></div>
+        <div className='w-full relative overflow-hidden'>
+          {/* Left and Right Fades for the "Glass" effect */}
+          <div className="absolute left-0 top-0 w-20 md:w-40 h-full bg-gradient-to-r from-black to-transparent z-10"></div>
+          <div className="absolute right-0 top-0 w-20 md:w-40 h-full bg-gradient-to-l from-black to-transparent z-10"></div>
+
+          {/* Framer Motion Wrapper */}
+          <motion.div 
+            className='flex whitespace-nowrap'
+            animate={{ x: [0, -1000] }} // Adjust -1000 based on total width
+            transition={{ 
+              repeat: Infinity, 
+              duration: 20, 
+              ease: "linear" 
+            }}
+          >
+            {/* First Set */}
+            <ul className='flex gap-4 md:gap-8 font-bold text-gray-300 px-4'>
+              {techs.map((item, index) => (
+                <li key={index} className='h-16 w-40 md:h-20 md:w-56 bg-gray-900/50 border border-gray-800 rounded-xl text-lg md:text-2xl flex items-center justify-center hover:border-indigo-500 hover:text-white transition-colors duration-300 cursor-default'>
+                  {item}
+                </li>
+              ))}
+            </ul>
+
+            {/* Duplicated Set for Seamless Loop */}
+            <ul className='flex gap-4 md:gap-8 font-bold text-gray-300 px-4'>
+              {techs.map((item, index) => (
+                <li key={`dup-${index}`} className='h-16 w-40 md:h-20 md:w-56 bg-gray-900/50 border border-gray-800 rounded-xl text-lg md:text-2xl flex items-center justify-center hover:border-indigo-500 hover:text-white transition-colors duration-300 cursor-default'>
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </motion.div>
         </div>
+      </div>
     </div>
-    </div>
-  )
-}
+  );
+};
 
-export default Technologies
+export default Technologies;
