@@ -1,5 +1,7 @@
 import React, { useEffect } from 'react';
 import { useMotionValue, useTransform, animate } from 'framer-motion';
+import { motion } from 'framer-motion';
+
 
 // --- Smart Counter Component ---
 const SmartNumber = ({ value }) => {

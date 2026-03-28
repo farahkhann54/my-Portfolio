@@ -1,7 +1,7 @@
 import React from 'react';
 // import { motion } from 'framer-motion';
 import '../App.css';
-
+import { motion } from 'framer-motion';
 const Technologies = () => {
   const techs = ["Javascript", "React", "Tailwind", "Express", "Next.js"];
 

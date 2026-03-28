@@ -1,5 +1,7 @@
 import React from 'react';
 import { Github, Mail, ArrowRight } from 'lucide-react';
+import { motion } from 'framer-motion';
+
 
 const ContactCTA = () => {
   return (

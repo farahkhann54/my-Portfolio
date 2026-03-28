@@ -1,6 +1,7 @@
 import React from 'react'
 import { PiGithubLogoThin, PiLinkedinLogoThin } from "react-icons/pi";
 import '../index.css'; 
+import { motion } from 'framer-motion';
 
 const Home = () => {
   // Animation Variants

@@ -1,6 +1,8 @@
 import React from 'react';
 // Removed unused import
 import { Globe, Palette, Layout, ArrowUpRight } from 'lucide-react';
+import { motion } from 'framer-motion';
+
 
 const FrontendProjects = () => {
   const projects = [

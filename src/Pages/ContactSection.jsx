@@ -1,5 +1,7 @@
 import React from 'react';
 import { Mail, Phone, MapPin, Send, Github, Linkedin, MessageCircle } from 'lucide-react';
+import { motion } from 'framer-motion';
+
 
 const ContactSection = () => {
   return (

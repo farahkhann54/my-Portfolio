@@ -3,7 +3,7 @@ import { useMotionValue, useTransform, animate } from 'framer-motion';
 import { FaCode } from "react-icons/fa6";
 import { TbRocket, TbTrophy } from "react-icons/tb";
 import { LuUsers } from "react-icons/lu";
-
+import { motion } from 'framer-motion';
 // 1. Counter Component
 const Counter = ({ value }) => {
   const count = useMotionValue(0);

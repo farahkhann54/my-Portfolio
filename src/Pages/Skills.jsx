@@ -1,5 +1,7 @@
 import React from 'react';
 import { FaReact, FaJs, FaHtml5, FaCss3Alt } from 'react-icons/fa';
+import { motion } from 'framer-motion';
+
 
 const Skills = () => {
   const mySkills = [
