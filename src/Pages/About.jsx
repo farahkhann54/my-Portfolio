@@ -69,7 +69,7 @@ const About = () => {
           </h2>
           <div className='space-y-6 text-gray-300 mt-6 leading-relaxed text-lg'>
             <p>
-              I’m a Senior Frontend Engineer with 5+ years of professional experience specializing in Next.js and modern UI/UX. My journey is fueled by curiosity and a commitment to creating high-performance, visually stunning web applications.
+              I’m a frontend-focused developer with professional experience building responsive applications using React.js and Next.js. I also work with React Native and contribute to selected backend tasks using Python, Django, PostgreSQL, and REST APIs while continuing to deepen my backend knowledge.
             </p>
           </div>
 
@@ -81,7 +81,7 @@ const About = () => {
             viewport={{ once: true }}
             className='grid grid-cols-1 sm:grid-cols-2 gap-4'
           >
-            {["Frontend Engineering (React, Next.js)", "TypeScript & Modern JavaScript", "UI/UX Design", "Performance & SEO"].map((skill, index) => (
+            {["Frontend Engineering (React, Next.js)", "Mobile Development (React Native)", "API Integration", "Performance & SEO"].map((skill, index) => (
               <motion.li 
                 key={index}
                 variants={fadeIn}
@@ -93,13 +93,14 @@ const About = () => {
             ))}
           </motion.ul>
 
-          <motion.button 
+          <motion.a
+            href="mailto:farahkhann7382@gmail.com"
             whileHover={{ scale: 1.05, boxShadow: "0px 0px 25px rgba(168, 85, 247, 0.6)" }}
             whileTap={{ scale: 0.95 }}
             className='h-14 w-full sm:w-56 mt-12 bg-purple-600 hover:bg-purple-500 text-white rounded-2xl font-bold text-lg shadow-lg transition-all flex items-center justify-center'
           >
-            Let's Connect
-          </motion.button>
+            Let&apos;s Connect
+          </motion.a>
         </motion.div>
 
         {/* Right Column: Stats Cards */}
@@ -110,10 +111,10 @@ const About = () => {
           viewport={{ once: true }}
           className='grid grid-cols-1 sm:grid-cols-2 gap-6'
         >
-          <StatCard icon={<FaCode />} count="50" suffix="+" title="Projects" desc="Web & Mobile" />
-          <StatCard icon={<TbRocket />} count="5" suffix="+" title="Experience" desc="Professional Years" />
-          <StatCard icon={<LuUsers />} count="20" suffix="+" title="Clients" desc="Happy customers" />
-          <StatCard icon={<TbTrophy />} count="100" suffix="%" title="Success" desc="On time delivery" />
+          <StatCard icon={<FaCode />} count="6" suffix="+" title="Projects" desc="Selected work" />
+          <StatCard icon={<TbRocket />} count="2" suffix="+" title="Experience" desc="Professional years" />
+          <StatCard icon={<LuUsers />} count="3" suffix="" title="Roles" desc="Internships & full-time" />
+          <StatCard icon={<TbTrophy />} count="2" suffix="" title="Focus Areas" desc="Web & mobile" />
         </motion.div>
 
       </div>

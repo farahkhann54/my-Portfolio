@@ -3,7 +3,7 @@ import React from 'react';
 import '../App.css';
 import { motion } from 'framer-motion';
 const Technologies = () => {
-  const techs = ["Javascript", "React", "Tailwind", "Express", "Next.js"];
+  const techs = ["JavaScript", "React.js", "Next.js", "React Native", "Tailwind CSS", "Django", "PostgreSQL"];
 
   return (
     <div className='w-full bg-black py-16 overflow-hidden'>

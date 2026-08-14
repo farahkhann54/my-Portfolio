@@ -22,8 +22,8 @@ const SmartNumber = ({ value }) => {
 const SkillsAndExperties = () => {
   const stats = [
     { number: "2", suffix: "+", label: "Years Experience" },
-    { number: "10", suffix: "+", label: "Projects Done" },
-    { number: "10", suffix: "", label: "Satisfied Clients" }
+    { number: "6", suffix: "+", label: "Selected Projects" },
+    { number: "3", suffix: "", label: "Professional Roles" }
   ];
 
   return (

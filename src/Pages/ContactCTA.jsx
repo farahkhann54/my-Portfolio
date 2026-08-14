@@ -38,23 +38,25 @@ const ContactCTA = () => {
         {/* Buttons Group - Smaller Padding & Text */}
         <div className="flex flex-col sm:flex-row gap-3 justify-center items-center">
           
-          <motion.button 
+          <motion.a
+            href="mailto:farahkhann7382@gmail.com"
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
             className="w-full sm:w-auto px-7 py-3 bg-indigo-600 text-white text-sm font-bold rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-indigo-900/20"
           >
             <Mail className="w-4 h-4" />
             Get In Touch
-          </motion.button>
+          </motion.a>
 
-          <motion.button 
+          <motion.a
+            href="#projects"
             whileHover={{ backgroundColor: "rgba(255,255,255,0.05)" }}
             whileTap={{ scale: 0.98 }}
             className="w-full sm:w-auto px-7 py-3 bg-transparent border border-white/10 text-white text-sm font-bold rounded-xl flex items-center justify-center gap-2 transition-all"
           >
             <Github className="w-4 h-4 text-gray-400" />
             Projects
-          </motion.button>
+          </motion.a>
 
         </div>
 

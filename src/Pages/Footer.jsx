@@ -17,7 +17,7 @@ const Footer = () => {
       >
         {/* Left Side: Copyright */}
         <p className="text-gray-500 text-sm font-medium tracking-tight text-center md:text-left">
-          © {currentYear} <span className="text-gray-300">Farah Khan™</span>. All Rights Reserved.
+          © {currentYear} <span className="text-gray-300">Farah Khan</span>. All Rights Reserved.
         </p>
 
         {/* Right Side: Quick Links - Adjusted gap for mobile */}

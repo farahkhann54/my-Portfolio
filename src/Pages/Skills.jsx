@@ -1,14 +1,17 @@
 import React from 'react';
-import { FaReact, FaJs, FaHtml5, FaCss3Alt } from 'react-icons/fa';
+import { FaReact, FaJs, FaHtml5, FaCss3Alt, FaPython } from 'react-icons/fa';
+import { SiNextdotjs } from 'react-icons/si';
 import { motion } from 'framer-motion';
 
 
 const Skills = () => {
   const mySkills = [
-    { name: "React.js", level: "95%", icon: <FaReact />, color: "text-blue-400", glow: "group-hover:shadow-blue-500/20" },
-    { name: "JavaScript", level: "90%", icon: <FaJs />, color: "text-yellow-400", glow: "group-hover:shadow-yellow-500/20" },
-    { name: "HTML5", level: "98%", icon: <FaHtml5 />, color: "text-orange-500", glow: "group-hover:shadow-orange-500/20" },
-    { name: "CSS3", level: "85%", icon: <FaCss3Alt />, color: "text-blue-500", glow: "group-hover:shadow-blue-600/20" },
+    { name: "React.js", level: "88%", icon: <FaReact />, color: "text-blue-400", glow: "group-hover:shadow-blue-500/20" },
+    { name: "Next.js", level: "82%", icon: <SiNextdotjs />, color: "text-white", glow: "group-hover:shadow-gray-500/20" },
+    { name: "React Native", level: "68%", icon: <FaReact />, color: "text-cyan-400", glow: "group-hover:shadow-cyan-500/20" },
+    { name: "JavaScript", level: "88%", icon: <FaJs />, color: "text-yellow-400", glow: "group-hover:shadow-yellow-500/20" },
+    { name: "HTML5 & CSS3", level: "92%", icon: <span className="flex"><FaHtml5 /><FaCss3Alt /></span>, color: "text-orange-500", glow: "group-hover:shadow-orange-500/20" },
+    { name: "Django & PostgreSQL", level: "55%", icon: <FaPython />, color: "text-green-400", glow: "group-hover:shadow-green-500/20" },
   ];
 
   // Container variants for staggered children
@@ -65,7 +68,7 @@ const Skills = () => {
                 </div>
                 <div>
                   <h3 className="text-xl md:text-2xl font-bold tracking-tight">{skill.name}</h3>
-                  <p className="text-gray-500 text-[10px] uppercase tracking-widest mt-1">Expertise Level</p>
+                  <p className="text-gray-500 text-[10px] uppercase tracking-widest mt-1">Current proficiency</p>
                 </div>
               </div>
               <div className="text-right">
@@ -91,7 +94,9 @@ const Skills = () => {
 
             {/* Footer Text: Reveal on Hover */}
             <motion.p className="mt-6 text-gray-500 text-sm leading-relaxed line-clamp-2 group-hover:text-gray-300 transition-colors duration-300">
-              Specialized in building high-performance, accessible, and scalable user interfaces using modern {skill.name} patterns.
+              {skill.name === 'Django & PostgreSQL'
+                ? 'Working knowledge gained through selected API, database-model, and integration tasks.'
+                : `Practical experience building responsive, maintainable interfaces with ${skill.name}.`}
             </motion.p>
           </motion.div>
         ))}

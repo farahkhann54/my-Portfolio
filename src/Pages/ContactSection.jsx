@@ -38,18 +38,18 @@ const ContactSection = () => {
           </div>
 
           <div className="space-y-4">
-            <ContactInfo icon={<Mail />} title="Email" detail="farahkhann7342@gmail.com" />
-            <ContactInfo icon={<Phone />} title="Phone" detail="03070215509" />
-            <ContactInfo icon={<MapPin />} title="Location" detail="Pakistan" />
+            <ContactInfo icon={<Mail />} title="Email" detail="farahkhann7382@gmail.com" href="mailto:farahkhann7382@gmail.com" />
+            <ContactInfo icon={<Phone />} title="Phone" detail="+92 307 0215509" href="tel:+923070215509" />
+            <ContactInfo icon={<MapPin />} title="Location" detail="Bahawalpur, Punjab" />
           </div>
 
           {/* Social Icons */}
           <div className="pt-6 md:pt-8">
             <h3 className="text-white font-bold mb-4 text-sm uppercase tracking-wider">Connect with me</h3>
             <div className="flex flex-wrap gap-3 md:gap-4">
-              <SocialIcon icon={<MessageCircle />} color="hover:text-green-500" />
-              <SocialIcon icon={<Linkedin />} color="hover:text-blue-500" />
-              <SocialIcon icon={<Github />} color="hover:text-purple-500" />
+              <SocialIcon icon={<MessageCircle />} color="hover:text-green-500" href="https://wa.me/923070215509" label="WhatsApp" />
+              <SocialIcon icon={<Linkedin />} color="hover:text-blue-500" href="https://www.linkedin.com/in/farah-khan-793a99392/" label="LinkedIn" />
+              <SocialIcon icon={<Github />} color="hover:text-purple-500" href="https://github.com/farahkhann54" label="GitHub" />
             </div>
           </div>
         </motion.div>
@@ -62,32 +62,32 @@ const ContactSection = () => {
           className="bg-[#111] border border-gray-800 p-6 md:p-10 rounded-3xl order-1 lg:order-2"
         >
           <h2 className="text-white text-xl md:text-2xl font-bold mb-6">Send me a message</h2>
-          <form className="space-y-4">
+          <form className="space-y-4" action="mailto:farahkhann7382@gmail.com" method="post" encType="text/plain">
             <div className="space-y-2">
               <label className="text-gray-400 text-[10px] md:text-xs font-bold uppercase">Full Name *</label>
-              <input type="text" placeholder="Enter your full name" className="w-full bg-[#1a1a1a] border border-gray-800 rounded-xl p-3 md:p-4 text-white focus:border-blue-500 outline-none transition-all text-sm" />
+              <input name="name" required type="text" placeholder="Enter your full name" className="w-full bg-[#1a1a1a] border border-gray-800 rounded-xl p-3 md:p-4 text-white focus:border-blue-500 outline-none transition-all text-sm" />
             </div>
 
             <div className="space-y-2">
               <label className="text-gray-400 text-[10px] md:text-xs font-bold uppercase">Email Address *</label>
-              <input type="email" placeholder="Enter your email address" className="w-full bg-[#1a1a1a] border border-gray-800 rounded-xl p-3 md:p-4 text-white focus:border-blue-500 outline-none transition-all text-sm" />
+              <input name="email" required type="email" placeholder="Enter your email address" className="w-full bg-[#1a1a1a] border border-gray-800 rounded-xl p-3 md:p-4 text-white focus:border-blue-500 outline-none transition-all text-sm" />
             </div>
 
             {/* Nested Grid: 1 col on mobile, 2 col on md+ */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="space-y-2">
                 <label className="text-gray-400 text-[10px] md:text-xs font-bold uppercase">Phone Number</label>
-                <input type="text" placeholder="Enter phone" className="w-full bg-[#1a1a1a] border border-gray-800 rounded-xl p-3 md:p-4 text-white focus:border-blue-500 outline-none transition-all text-sm" />
+                <input name="phone" type="text" placeholder="Enter phone" className="w-full bg-[#1a1a1a] border border-gray-800 rounded-xl p-3 md:p-4 text-white focus:border-blue-500 outline-none transition-all text-sm" />
               </div>
               <div className="space-y-2">
                 <label className="text-gray-400 text-[10px] md:text-xs font-bold uppercase">Company (Optional)</label>
-                <input type="text" placeholder="Enter company name" className="w-full bg-[#1a1a1a] border border-gray-800 rounded-xl p-3 md:p-4 text-white focus:border-blue-500 outline-none transition-all text-sm" />
+                <input name="company" type="text" placeholder="Enter company name" className="w-full bg-[#1a1a1a] border border-gray-800 rounded-xl p-3 md:p-4 text-white focus:border-blue-500 outline-none transition-all text-sm" />
               </div>
             </div>
 
             <div className="space-y-2">
               <label className="text-gray-400 text-[10px] md:text-xs font-bold uppercase">Message *</label>
-              <textarea rows="4" placeholder="Tell me about your project..." className="w-full bg-[#1a1a1a] border border-gray-800 rounded-xl p-3 md:p-4 text-white focus:border-blue-500 outline-none transition-all resize-none text-sm"></textarea>
+              <textarea name="message" required rows="4" placeholder="Tell me about your project..." className="w-full bg-[#1a1a1a] border border-gray-800 rounded-xl p-3 md:p-4 text-white focus:border-blue-500 outline-none transition-all resize-none text-sm"></textarea>
             </div>
 
             <motion.button 
@@ -106,22 +106,22 @@ const ContactSection = () => {
 };
 
 // Helper Components
-const ContactInfo = ({ icon, title, detail }) => (
+const ContactInfo = ({ icon, title, detail, href }) => (
   <div className="flex items-center gap-4 bg-[#111] p-4 md:p-5 rounded-2xl border border-gray-800 hover:border-blue-500/50 transition-all group">
     <div className="w-10 h-10 md:w-12 md:h-12 rounded-xl bg-blue-600/10 flex items-center justify-center text-blue-500 group-hover:scale-110 transition-transform flex-shrink-0">
       {React.cloneElement(icon, { size: 20 })}
     </div>
     <div className="min-w-0">
       <h4 className="text-gray-500 text-[10px] font-bold uppercase tracking-widest">{title}</h4>
-      <p className="text-white font-medium text-sm md:text-base truncate">{detail}</p>
+      {href ? <a href={href} className="text-white font-medium text-sm md:text-base truncate hover:text-blue-400">{detail}</a> : <p className="text-white font-medium text-sm md:text-base truncate">{detail}</p>}
     </div>
   </div>
 );
 
-const SocialIcon = ({ icon, color }) => (
-  <div className={`w-10 h-10 md:w-12 md:h-12 rounded-xl bg-[#111] border border-gray-800 flex items-center justify-center text-gray-400 cursor-pointer transition-all ${color} hover:border-current flex-shrink-0`}>
+const SocialIcon = ({ icon, color, href, label }) => (
+  <a href={href} target="_blank" rel="noreferrer" aria-label={label} className={`w-10 h-10 md:w-12 md:h-12 rounded-xl bg-[#111] border border-gray-800 flex items-center justify-center text-gray-400 cursor-pointer transition-all ${color} hover:border-current flex-shrink-0`}>
     {React.cloneElement(icon, { size: 20 })}
-  </div>
+  </a>
 );
 
 export default ContactSection;

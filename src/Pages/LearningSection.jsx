@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 
 const LearningSection = () => {
-  const currentInterests = ["Microservices", "Kubernetes", "Serverless"];
+  const currentInterests = ["React Native", "Django REST APIs", "PostgreSQL"];
 
   return (
     <div className="bg-[#050505] py-12 flex items-center justify-center px-6 overflow-hidden">
@@ -55,7 +55,7 @@ const LearningSection = () => {
               transition={{ delay: 0.3 }}
               className="text-gray-400 text-sm md:text-base leading-relaxed max-w-lg"
             >
-              Currently deep-diving into infrastructure and high-scale system design to build better digital experiences.
+              Currently strengthening mobile development with React Native and building deeper backend knowledge through Django REST APIs and PostgreSQL.
             </motion.p>
 
             {/* Smart "Tags" - Smaller and more refined */}
